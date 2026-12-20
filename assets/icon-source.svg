@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100" role="img" aria-label="Sheafworks logo">
+  <!-- Sheafworks mark: three brushed-steel rods (Chrome, Edge, Firefox) bound by one signal-yellow band.
+       Vector master; packaging/generate_icons.py draws the same geometry into icon.png / icon.ico / icon.icns. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#343B44"/>
+      <stop offset="1" stop-color="#15191E"/>
+    </linearGradient>
+    <linearGradient id="steel" gradientUnits="userSpaceOnUse" x1="28" y1="14" x2="72" y2="88">
+      <stop offset="0" stop-color="#F1F4F7"/>
+      <stop offset=".55" stop-color="#B9C2CB"/>
+      <stop offset="1" stop-color="#7D8893"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22.5" fill="url(#tile)"/>
+  <rect x=".75" y=".75" width="98.5" height="98.5" rx="22.5" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="1.5"/>
+  <g stroke="url(#steel)" stroke-width="10" stroke-linecap="round">
+    <path d="M33 84 L42 18"/>
+    <path d="M50 86 V16"/>
+    <path d="M67 84 L58 18"/>
+  </g>
+  <rect x="28" y="45" width="44" height="13" rx="3" fill="#F5C400"/>
+  <g fill="#1B2026">
+    <circle cx="36" cy="51.5" r="2.2"/>
+    <circle cx="64" cy="51.5" r="2.2"/>
+  </g>
+</svg>
