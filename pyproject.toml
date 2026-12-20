@@ -1,0 +1,17 @@
+[project]
+name = "sheafworks"
+version = "1.0.0"
+description = "Sheafworks: launch, clean up, back up and restore Chrome, Edge and Firefox profiles."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cryptography>=44",
+    "customtkinter>=5.2.2",
+    "pillow>=10.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "nuitka>=4.4",
+    "zstandard>=0.23",
+]
